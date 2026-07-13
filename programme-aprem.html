@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Au programme demain...</title>
+<title>On fait quoi aujourd'hui</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -381,12 +381,12 @@ const RETOUR_TEXT = {
   balade_soir: "On traîne encore un peu, tu choisis : on longe la Seine, petit crochet par la Tour Eiffel, ou dernier verre en terrasse."
 };
 
-const GOUTER_TEXT = "Petite pause sucrée, on avisera selon où on traîne dans Paris à ce moment-là : tiramisu à emporter, glace, cookies, un p'tit Subway sucré, fondant au chocolat... on choisira sur le moment !";
+const GOUTER_TEXT = "Petite pause sucrée, on avisera selon où on traîne dans Paris à ce moment-là : tiramisserie, glace, cookies Subway, fondant au chocolat... on choisira sur le moment !";
 
 const MOVIES = [
-  { title:"Des Minions et des Monstres", note:"3,3", blurb:"Animation familiale, pour un moment léger et rafraîchissant." },
-  { title:"La Bataille de Gaulle — Partie 1", note:"3,8", blurb:"Biopic historique en grand format, plus posé." },
-  { title:"Jim Queen", note:"4", blurb:"Comédie animée déjantée et décalée." }
+  { title:"Des Minions et des Monstres", note:"3,3", blurb:"Mimi sans prise de tête, ça détend." },
+  { title:"La Bataille de Gaulle — Partie 1", note:"3,8", blurb:"Là faut bien calculer son coup pour être à l'heure mais au moins on est au frais longtemps." },
+  { title:"Jim Queen", note:"4", blurb:"Je sais pas lol ça à l'air ." }
 ];
 
 function buildMovieAccordion(){
@@ -417,8 +417,8 @@ function toggleMovie(i){
 
 function buildRecap(){
   const steps = [
-    {time:'13:30', title:'Déjeuner', desc:DEJ_TEXT[answers.dej]},
-    {time:'14:30', title:'Activité', desc:ACTIVITE_TEXT[answers.activite], extra: answers.activite === 'cinema' ? buildMovieAccordion() : ''},
+    {time:'13:00', title:'Déjeuner', desc:DEJ_TEXT[answers.dej]},
+    {time:'14:00', title:'Activité', desc:ACTIVITE_TEXT[answers.activite], extra: answers.activite === 'cinema' ? buildMovieAccordion() : ''},
   ];
 
   if(answers.activite !== 'seine'){
@@ -426,7 +426,7 @@ function buildRecap(){
   }
 
   steps.push(
-    {time:'17:00', title:'ZigZag (15e) — apéro & match', desc:"On file vers 17h, faut être là tôt... Camembert rôti, pintes pêche, et on patiente jusqu'au coup d'envoi à 21h !!"},
+    {time:'17:00', title:'ZigZag — apéro & match', desc:"On file vers 17h, faut être là tôt... Camembert rôti, pintes pêche, et on patiente jusqu'au coup d'envoi à 21h !!"},
     {time:'22h30~23h', title:'Retour', desc:RETOUR_TEXT[answers.retour]}
   );
 
